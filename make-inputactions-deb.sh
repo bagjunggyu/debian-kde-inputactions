@@ -13,6 +13,11 @@ if [ -f "$CONFIG_FILE" ]; then
     echo "=== 기존 설정 백업 완료: $BACKUP_PATH ==="
 fi
 
+if [ ! -d "$REPO_DIR" ]; then
+  echo "=== 소스 저장소 클론 중 ==="
+  git clone --recursive https://github.com/gbytedev/kwin-gestures "$REPO_DIR"
+fi
+
 cd "$REPO_DIR"
 git submodule update --init --recursive
 
