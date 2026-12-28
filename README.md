@@ -1,6 +1,6 @@
 # Debian 14 KDE Plasma 6 Wayland - InputActions 백업
 
-데비안 14(Forky) KDE Plasma 6 Wayland 환경에서 **[InputActions(구 kwin-gestures)](https://github.com/gbytedev/kwin-gestures)** 를`.deb` 패키지로 빌드해서 개인적인 멀티 터치 제스처 설정(`config.yaml`)과 함께 보관하는 곳입니다.
+데비안 14(Forky) KDE Plasma 6 Wayland 환경에서 **[InputActions(구 kwin-gestures)](https://github.com/gbytedev/kwin-gestures)** 를 `.deb` 패키지로 빌드해서 개인적인 멀티 터치 제스처 설정(`config.yaml`)과 함께 보관하는 곳입니다.
 
 ## 📦 폴더 및 파일 구성
 * `debs/`: 빌드된 `inputactions-kwin` 및 `inputactions-ctl` `.deb` 패키지
