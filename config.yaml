@@ -1,0 +1,73 @@
+touchpad:
+  gestures:
+    # === 3손가락 제스처 ===
+    # 3손가락 위로 스와이프 -> 창 최대화 (Alt + W)
+    - type: swipe
+      fingers: 3
+      direction: up
+      actions:
+        - input:
+            - keyboard: [ leftalt+w ]
+
+    # 3손가락 아래로 스와이프 -> 창 닫기 (Alt + Q)
+    - type: swipe
+      fingers: 3
+      direction: down
+      actions:
+        - input:
+            - keyboard: [ leftalt+q ]
+
+    # 3손가락 왼쪽 스와이프 -> 뒤로 가기 (Alt + ←)
+    - type: swipe
+      fingers: 3
+      direction: left
+      actions:
+        - input:
+            - keyboard: [ leftalt+left ]
+
+    # 3손가락 오른쪽 스와이프 -> 앞으로 가기 (Alt + →)
+    - type: swipe
+      fingers: 3
+      direction: right
+      actions:
+        - input:
+            - keyboard: [ leftalt+right ]
+
+    # === 4손가락 제스처 ===
+    # 4손가락 위로 스와이프 -> 전체화면 보기 토글 (Super + W)
+    - type: swipe
+      fingers: 4
+      direction: up
+      actions:
+        - input:
+            - keyboard: [ leftmeta+w ]
+
+    # 4손가락 아래로 스와이프 -> 현재 탭 닫기 (Ctrl + W)
+    - type: swipe
+      fingers: 4
+      direction: down
+      actions:
+        - input:
+            - keyboard: [ leftctrl+w ]
+
+    # 4손가락 왼쪽 스와이프 -> 이전 탭 이동 (Ctrl + PageUp / Ctrl + Shift + Tab 대체)
+    - type: swipe
+      fingers: 4
+      direction: left
+      actions:
+        - input:
+            - keyboard: [ leftctrl+pageup ]
+
+    # 4손가락 오른쪽 스와이프 -> 다음 탭 이동 (Ctrl + Tab)
+    - type: swipe
+      fingers: 4
+      direction: right
+      actions:
+        - input:
+            - keyboard: [ leftctrl+tab ]
+
+    # 4손가락 탭 -> 바탕화면 보기
+    - type: tap
+      fingers: 4
+      actions:
+        - plasma_shortcut: kwin,Show Desktop
