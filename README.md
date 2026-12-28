@@ -15,7 +15,7 @@
 터미널을 열고 아래 명령어를 순서대로 실행합니다.
 
 ```bash
-git clone https://github.com
+git clone https://github.com/bagjunggyu/debian-kde-inputactions.git
 cd debian-kde-inputactions
 chmod +x install.sh make-inputactions-deb.sh
 ./install.sh
