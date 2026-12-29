@@ -37,7 +37,7 @@ for MODULE in kwin ctl; do
     DESTDIR="$PKG_DIR" make install
 
     mkdir -p "$PKG_DIR/DEBIAN"
-    printf "Package: inputactions-%s\nVersion: 0.9.0-%s\nSection: utils\nPriority: optional\nArchitecture: amd64\nMaintainer: %s\nDescription: InputActions (%s) for KDE Plasma 6 Wayland\n" \
+    printf "Package: inputactions-%s\nVersion: 0.9.0-%s\nSection: utils\nPriority: optional\nArchitecture: amd64\nDepends: kwin-wayland, libyaml-cpp0.9\nMaintainer: %s\nDescription: InputActions (%s) for KDE Plasma 6 Wayland\n" \
         "$MODULE" "$(date +%Y%m%d)" "$USER" "$MODULE" > "$PKG_DIR/DEBIAN/control"
 
     DEB_FILE="$DEB_OUT_DIR/inputactions-${MODULE}_0.9.0-$(date +%Y%m%d)_amd64.deb"
